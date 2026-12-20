@@ -31,3 +31,4 @@ __pycache__/
 /results_kuramoto_paired/
 *.npy
 *.npz
+!/experiments/ecology/fixtures/*.npz
