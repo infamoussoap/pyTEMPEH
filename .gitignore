@@ -2,6 +2,7 @@
 /archive/
 /report/
 /output/
+/runs/
 /build/
 /dist/
 *.egg-info/
