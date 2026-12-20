@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64", "pybind11>=2.12"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyTEMPEH"
+version = "0.1.0"
+description = "Tempered Equilibrium Hunting with parallel surrogate PT-MAKLA"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+
+[project.scripts]
+pyTEMPEH = "pyTEMPEH.cli:main"
+
+[tool.setuptools]
+packages = ["pyTEMPEH"]

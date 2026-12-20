@@ -1,0 +1,32 @@
+# Local archives and generated outputs
+/archive/
+/report/
+/output/
+/build/
+/dist/
+*.egg-info/
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+*.py[cod]
+*.so
+*.dylib
+*.log
+.env
+.env.*
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+
+# Local study workspaces and raw simulation arrays
+/research_*/
+/results_kuramoto_paired/
+*.npy
+*.npz
