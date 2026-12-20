@@ -101,7 +101,7 @@ def count(result, model, args, rng, sweeps=None, hot=None):
 def combine_checkpoints(checkpoints, fits):
     rows = []
     for sweeps in checkpoints:
-        estimates = np.exp([row[sweeps]["log_certified_ratio"] for row in fits])
+        estimates = np.exp([r[sweeps]["log_certified_ratio"] for r in fits])
         half = np.exp([row[sweeps//2]["log_certified_ratio"] for row in fits])
         estimate = interval(estimates)
         mean = estimate["estimate"]

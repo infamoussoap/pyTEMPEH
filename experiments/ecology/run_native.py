@@ -257,7 +257,7 @@ def main():
     if args.replicas < 3 or args.epsilon <= 0 or args.draws < 4:
         parser.error("Use positive epsilon, at least 3 replicas and 4 draws")
     if min(args.stride, args.workers) < 1 or args.modules < 2:
-        parser.error("Use positive stride and workers and at least two modules")
+        parser.error("Use positive stride and workers, with at least 2 modules")
     if min(args.anchor_jump_interval, args.metric_block) < 0:
         parser.error("Jump interval and metric block must be nonnegative")
     if args.layout != "ring" and args.modules % 4:

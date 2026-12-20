@@ -32,3 +32,4 @@ __pycache__/
 *.npy
 *.npz
 !/experiments/ecology/fixtures/*.npz
+!/experiments/kuramoto/fixtures/*_model.npz

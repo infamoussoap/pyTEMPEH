@@ -14,7 +14,8 @@ from pyTEMPEH.models import bistable
 from pyTEMPEH.periodic_chain import (RESIDUAL_RADIUS, coupled_hot_anchor,
                                      field, independent_hot_mass)
 from pyTEMPEH.reference import finite_reference
-from pyTEMPEH.sampler import SamplerConfig, initial_ladder, random_starts, sample
+from pyTEMPEH.sampler import (SamplerConfig, initial_ladder, random_starts,
+                              sample)
 
 
 DESIGNS = {"2d005": (2, .05, False), "2d010": (2, .10, False),
@@ -87,7 +88,8 @@ def experiment(case, destination, seed, groups):
     dimension, epsilon, equilibrium = DESIGNS[case]
     if dimension == 2:
         model = bistable()
-        truth = finite_reference(epsilon)["normalizers"][1]/(2*np.pi*epsilon**2)
+        normalizer = finite_reference(epsilon)["normalizers"][1]
+        truth = normalizer/(2*np.pi*epsilon**2)
     else:
         model = bistable(dimension=dimension)
         truth = 3**dimension

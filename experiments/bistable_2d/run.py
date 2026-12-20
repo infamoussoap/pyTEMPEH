@@ -47,7 +47,8 @@ def run_case(output, epsilon, draws, cohort, seed, workers, keep_samples):
     )}
     settings.update(cohort=cohort, seed=seed, replicas=len(beta),
                     ensembles=len(starts))
-    roots = [MODES[i] for i in root_indices] if cohort == "equilibrium" else None
+    roots = ([MODES[i] for i in root_indices]
+             if cohort == "equilibrium" else None)
     summary.update(config=settings, sampler_seed=cfg.seed, initial_beta=beta,
                    start_roots=roots, sampling_and_warmup_wall_seconds=elapsed)
     _save(output, summary, results, dict(starts=starts), keep_samples)

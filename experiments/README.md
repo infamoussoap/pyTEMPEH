@@ -3,6 +3,7 @@
 - [Two-dimensional bistable system](bistable_2d/README.md)
 - [Periodic chains](periodic_chains/README.md)
 - [Higher-order ecology](ecology/README.md)
+- [Kuramoto oscillator networks](kuramoto/README.md)
 
 The scripts are run from the repository root with pyTEMPEH installed.
 Raw runs under `runs/` are ignored by Git. The drivers write summaries
