@@ -99,6 +99,7 @@ python -m unittest discover -s tests -v
 - `pyTEMPEH/` contains the Python API, CLI and numerical references.
 - `cpp/` contains the C++17 model and sampler implementations.
 - `tests/` contains the native regression tests.
+- [`experiments/`](experiments/README.md) contains reproducible benchmark runs.
 
 The manuscript, historical campaigns, and existing run output stay in
 the local workspace. The manuscript reproduction index is
